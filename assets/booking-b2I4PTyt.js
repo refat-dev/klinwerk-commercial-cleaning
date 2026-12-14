@@ -1,0 +1,1 @@
+import"./main-CQsWvCqf.js";const t=document.getElementById("b-date");t.min=new Date().toISOString().slice(0,10);const e=new URLSearchParams(location.search).get("service");e&&(document.getElementById("b-svc").value=e);
