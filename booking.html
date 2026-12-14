@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Book a Cleaning · Klinwerk</title>
+  <meta name="description" content="Request a commercial or home cleaning booking online." />
+  <meta property="og:title" content="Book a Cleaning · Klinwerk" /><meta property="og:description" content="Request a commercial or home cleaning booking online." /><meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0E3B43" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<!-- @include header -->
+<main id="main">
+<section class="page-banner"><div class="container"><nav class="bc small mb-3" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Booking</span></nav><h1 data-split>Book a Cleaning</h1><p class="op mt-3 mb-0" style="max-width:560px">Tell us about your site — a supervisor calls you within 4 business hours.</p></div><svg class="splash" style="right:-60px;top:-40px;width:320px" viewBox="0 0 200 200" aria-hidden="true"><path fill="#F7A600" opacity=".9" d="M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z;M105 25c30 5 25 25 50 40s25 35 5 55-20 45-50 45-45-20-70-35S15 85 35 60 75 20 105 25z;M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z"/></path></svg></section>
+<section class="section"><div class="container" style="max-width:900px"><form class="js-form row g-3 bg-white p-4 p-md-5 rounded-5 shadow-sm" data-api="/api/booking" novalidate id="book-form">
+  <div class="col-md-6"><label for="b-name" class="form-label">Full name *</label><input id="b-name" name="name" class="form-control" required minlength="2" autocomplete="name"></div>
+  <div class="col-md-6"><label for="b-company" class="form-label">Company</label><input id="b-company" name="company" class="form-control" autocomplete="organization"></div>
+  <div class="col-md-6"><label for="b-email" class="form-label">Email *</label><input id="b-email" name="email" type="email" class="form-control" required autocomplete="email"></div>
+  <div class="col-md-6"><label for="b-phone" class="form-label">Phone *</label><input id="b-phone" name="phone" type="tel" class="form-control" required minlength="7" autocomplete="tel"></div>
+  <div class="col-md-4"><label for="b-svc" class="form-label">Service *</label><select id="b-svc" name="service" class="form-select" required><option value="">Choose…</option><option>Office Cleaning</option><option>Window & Glass</option><option>Deep Sanitising</option><option>Floor Care</option><option>Post-Construction</option><option>Residential</option></select></div>
+  <div class="col-md-4"><label for="b-size" class="form-label">Space size *</label><select id="b-size" name="size" class="form-select" required><option value="">Choose…</option><option>Under 100 m²</option><option>100–300 m²</option><option>300–1000 m²</option><option>1000 m²+</option></select></div>
+  <div class="col-md-4"><label for="b-date" class="form-label">Preferred date *</label><input id="b-date" name="date" type="date" class="form-control" required></div>
+  <div class="col-12"><label for="b-notes" class="form-label">Notes</label><textarea id="b-notes" name="notes" rows="4" class="form-control" placeholder="Access, priorities, frequency…"></textarea></div>
+  <div class="col-12"><button class="btn-pill magnetic">Request booking →</button></div>
+</form><p class="form-msg text-center" role="status"></p></div></section>
+</main>
+<!-- @include footer -->
+<script type="module" src="/src/js/main.js"></script>
+<script type="module" src="/src/js/booking.js"></script>
+</body></html>

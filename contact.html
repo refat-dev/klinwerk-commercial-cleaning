@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact · Klinwerk</title>
+  <meta name="description" content="Contact Klinwerk for commercial and home cleaning quotes." />
+  <meta property="og:title" content="Contact · Klinwerk" /><meta property="og:description" content="Contact Klinwerk for commercial and home cleaning quotes." /><meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0E3B43" /><link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+</head>
+<body>
+<!-- @include header -->
+<main id="main">
+<section class="page-banner"><div class="container"><nav class="bc small mb-3" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">Contact</span></nav><h1 data-split>Contact Us</h1><p class="op mt-3 mb-0" style="max-width:560px">We reply within one business day — or call our 24/7 emergency line.</p></div><svg class="splash" style="right:-60px;top:-40px;width:320px" viewBox="0 0 200 200" aria-hidden="true"><path fill="#F7A600" opacity=".9" d="M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z"><animate attributeName="d" dur="8s" repeatCount="indefinite" values="M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z;M105 25c30 5 25 25 50 40s25 35 5 55-20 45-50 45-45-20-70-35S15 85 35 60 75 20 105 25z;M100 20c25 0 30 30 55 35s30 40 10 60-10 50-45 55-50-15-75-30S10 90 30 65 75 20 100 20z"/></path></svg></section>
+<section class="section"><div class="container"><div class="row g-5">
+  <div class="col-lg-5"><div class="info-card" data-reveal><h2 class="h3" style="color:var(--teal)">Get in touch</h2>
+    <p class="op mt-3"><b>Office</b><br>Friedrichstraße 88, 10117 Berlin</p><p class="op"><b>Phone</b><br><a href="tel:+493000000000">+49 30 0000 0000</a></p><p class="op"><b>Email</b><br><a href="mailto:hello@klinwerk.de">hello@klinwerk.de</a></p><p class="op mb-0"><b>Hours</b><br>Mon–Sat 7:00–20:00</p></div></div>
+  <div class="col-lg-7"><form class="js-form row g-3" data-api="/api/contact" novalidate>
+    <div class="col-md-6"><label for="c-name" class="form-label">Name *</label><input id="c-name" name="name" class="form-control" required minlength="2" autocomplete="name"></div>
+    <div class="col-md-6"><label for="c-email" class="form-label">Email *</label><input id="c-email" name="email" type="email" class="form-control" required autocomplete="email"></div>
+    <div class="col-12"><label for="c-sub" class="form-label">Subject</label><input id="c-sub" name="subject" class="form-control"></div>
+    <div class="col-12"><label for="c-msg" class="form-label">Message *</label><textarea id="c-msg" name="message" rows="6" class="form-control" required minlength="10"></textarea></div>
+    <input name="website" class="d-none" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="col-12"><button class="btn-pill magnetic">Send message →</button></div>
+  </form><p class="form-msg" role="status"></p></div>
+</div></div></section>
+</main>
+<!-- @include footer -->
+<script type="module" src="/src/js/main.js"></script>
+</body></html>

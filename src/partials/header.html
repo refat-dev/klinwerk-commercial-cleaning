@@ -1,0 +1,39 @@
+<!-- Top bar + header (shared partial, inlined at build time) -->
+<a href="#main" class="visually-hidden-focusable skip">Skip to content</a>
+<div class="topbar d-none d-lg-block">
+  <div class="container d-flex justify-content-between align-items-center">
+    <div class="socials" aria-label="Social links"><a href="#" aria-label="LinkedIn">in</a><a href="#" aria-label="Instagram">ig</a><a href="#" aria-label="Facebook">fb</a></div>
+    <div class="d-flex gap-4"><span>📍 Friedrichstraße 88, 10117 Berlin</span><a href="mailto:hello@klinwerk.de">✉ hello@klinwerk.de</a><span>🌐 English</span></div>
+  </div>
+</div>
+<header class="site-header" id="hdr">
+  <div class="container d-flex align-items-center justify-content-between gap-3">
+    <button class="dots-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#sidebar" aria-label="Open info panel"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></button>
+    <a href="/" class="logo" aria-label="Klinwerk home"><svg width="34" height="34" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0E3B43"/><path d="M9 24V8h4v6l6-6h5l-7 7 7 9h-5l-5-6-1 1v5z" fill="#F7A600"/></svg><span class="lt">Klin<b>w</b>erk</span></a>
+    <nav class="main-nav d-none d-xl-block" aria-label="Main">
+      <ul>
+        <li><a href="/" data-nav="index">Home</a></li>
+        <li><a href="/about.html" data-nav="about">About</a></li>
+        <li class="has-dd"><a href="/services.html" data-nav="services">Services</a>
+          <ul class="dd"><li><a href="/services.html">All services</a></li><li><a href="/service.html?s=office-cleaning">Office cleaning</a></li><li><a href="/service.html?s=deep-sanitising">Deep sanitising</a></li><li><a href="/service.html?s=window-glass">Window & glass</a></li></ul></li>
+        <li><a href="/projects.html" data-nav="projects">Projects</a></li>
+        <li class="has-dd"><a href="/team.html" data-nav="team">Pages</a>
+          <ul class="dd"><li><a href="/team.html">Team</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/faq.html">FAQ</a></li><li><a href="/booking.html">Booking</a></li></ul></li>
+        <li><a href="/blog.html" data-nav="blog">News</a></li>
+        <li><a href="/contact.html" data-nav="contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="d-flex align-items-center gap-2">
+      <a href="/booking.html" class="btn-outline-pill magnetic d-none d-sm-inline-flex">Get a Free Quote</a>
+      <button class="burger d-xl-none" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav" aria-label="Open menu"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="offcanvas offcanvas-end mobile-nav" tabindex="-1" id="mobileNav" aria-label="Menu">
+  <div class="offcanvas-header"><span class="logo"><span class="lt">Klin<b>w</b>erk</span></span><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body"><nav><a href="/">Home</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/projects.html">Projects</a><a href="/team.html">Team</a><a href="/pricing.html">Pricing</a><a href="/faq.html">FAQ</a><a href="/blog.html">News</a><a href="/contact.html">Contact</a><a href="/booking.html" class="btn-pill mt-3">Book now</a></nav></div>
+</div>
+<div class="offcanvas offcanvas-start sidebar" tabindex="-1" id="sidebar" aria-label="About Klinwerk">
+  <div class="offcanvas-header"><span class="logo"><span class="lt">Klin<b>w</b>erk</span></span><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button></div>
+  <div class="offcanvas-body"><p>Commercial & home cleaning across Germany since 2013. 300+ trained cleaners, ISO 9001 & 14001 certified.</p><h3 class="h6 mt-4">Contact</h3><p>+49 30 0000 0000<br>hello@klinwerk.de</p><h3 class="h6 mt-4">Opening hours</h3><p>Mon–Sat 7:00–20:00<br>Emergency line 24/7</p><a class="btn-pill mt-3" href="/booking.html">Book a clean</a></div>
+</div>
