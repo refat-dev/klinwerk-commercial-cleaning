@@ -3,11 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "Klinwerk — Clinox-inspired commercial cleaning website. Vite multi-page + Bootstrap 5 + SCSS + GSAP, Express API.",
+  "description": "Klinwerk \u2014 Clinox-inspired commercial cleaning website. Vite multi-page + Bootstrap 5 + SCSS + GSAP, Express API.",
   "scripts": {
     "dev": "concurrently -n api,web -c yellow,cyan \"node --watch server/index.js\" \"vite\"",
     "build": "vite build",
-    "start": "NODE_ENV=production node server/index.js"
+    "start": "NODE_ENV=production node server/index.js",
+    "build:pages": "node scripts/pages-build.mjs --base /klinwerk-commercial-cleaning --out dist --cmd \"vite build\""
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.0.0",

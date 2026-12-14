@@ -27,6 +27,8 @@ const partials = () => ({
 });
 
 export default defineConfig({
+  // GitHub Pages serves under /<repo>/ (PAGES_BASE is set by `npm run build:pages`)
+  base: process.env.PAGES_BASE ? process.env.PAGES_BASE + "/" : "/",
   plugins: [partials()],
   build: { rollupOptions: { input: pages } },
   server: { proxy: { "/api": "http://localhost:4004" } },

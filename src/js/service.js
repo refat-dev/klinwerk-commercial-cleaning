@@ -1,7 +1,7 @@
 /** Service detail: renders the service named by ?s=…; unknown slugs redirect to the 404 page. */
 import { services, icon } from "./data.js";
 const s = services.find((x) => x.slug === new URLSearchParams(location.search).get("s"));
-if (!s) location.replace("/404.html");
+if (!s) location.replace(import.meta.env.BASE_URL + "404.html");
 else {
   document.title = `${s.name} · Klinwerk`;
   document.querySelector('meta[name="description"]').content = s.text;

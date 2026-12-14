@@ -1,4 +1,21 @@
-# Klinwerk — Commercial Cleaning (Website 04 · Clinox-inspired)
+# Klinwerk — Commercial Cleaning (Clinox-inspired)
+
+> **Live demo:** https://refat-dev.github.io/klinwerk-commercial-cleaning/  
+> **Repository:** https://github.com/refat-dev/klinwerk-commercial-cleaning
+
+## GitHub Pages deployment
+
+The live demo is a static build published from the `gh-pages` branch:
+
+```bash
+npm install
+npm run build:pages   # static build for https://refat-dev.github.io/klinwerk-commercial-cleaning/
+```
+
+`build:pages` builds the site under the `/klinwerk-commercial-cleaning/` base path and runs `scripts/gh-pages.mjs`, which prefixes the base path and adds `scripts/gh-shim.js`.
+
+GitHub Pages can't run server code, so on the live demo the shim handles the `/api/*` calls in the browser. Forms, validation and the other flows still work, but the data is saved in your browser's localStorage, and every message says "(Demo mode: saved in your browser.)". To store real submissions on a server, deploy the normal Node build (`npm run build` + `npm start`), as described below.
+
 
 A multi-page commercial cleaning website. The layout follows the **Clinox** reference: top bar, dot-grid off-canvas button, nav with dropdowns and a pill CTA, centred hero with a highlighted word, rotating experience badge and paint splashes, quick-quote bar, numbered service cards, about block, project slider, 3-step process, info + stats panel, team grid, vertical-tab "objectives" with a video play button, consult CTA strip, testimonials, a giant outlined text marquee, news cards and a "We'd like to talk" footer. Brand, copy, illustrations and code are original.
 
