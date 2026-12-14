@@ -115,3 +115,20 @@ a { text-decoration: none; }
 // Page transition curtain
 .curtain { position: fixed; inset: 0; background: var(--teal); z-index: 2000; transform-origin: bottom; pointer-events: none; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } .curtain { display: none; } }
+
+/* ---------- Photography (Unsplash images, see src/js/images.js) ---------- */
+.photo { display: block; width: 100%; height: 100%; object-fit: cover; }
+.svc-card .svc-photo { margin: -36px -30px 26px; height: 180px; overflow: hidden;
+  img { transition: transform .9s var(--ease); } }
+.svc-card:hover .svc-photo img { transform: scale(1.08); }
+.proj .art img { position: absolute; inset: 0; }
+.proj .art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(14,59,67,.55)); }
+.member .ph img { position: absolute; inset: 0; transition: transform .8s var(--ease); }
+.member:hover .ph img { transform: scale(1.06); }
+.member .ph::after { z-index: 1; }
+.post-card .img img { transition: transform .8s var(--ease); }
+.post-card:hover .img img { transform: scale(1.06); }
+.video-thumb { overflow: hidden; border-radius: 26px;
+  .vt-img { position: absolute; inset: 0; }
+  &::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(247,166,0,.35), rgba(14,59,67,.55)); }
+  .play { z-index: 2; } > .collapse { z-index: 3; } }

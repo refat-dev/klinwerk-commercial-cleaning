@@ -24,15 +24,14 @@
       </div>
       <div class="col-lg-5">
         <!-- Original hero illustration with morphing paint splashes -->
-        <svg class="hero-figure" viewBox="0 0 420 480" role="img" aria-label="Cleaning illustration with paint splashes">
+        <svg class="hero-figure" viewBox="0 0 420 480" role="img" aria-label="Klinwerk cleaner mopping a floor, framed by paint splashes">
           <path fill="#F7A600" d="M300 30c40 10 70 40 80 80s-20 70 0 100-30 60-70 50-60-40-90-30-50-40-20-80 60-130 100-120z"><animate attributeName="d" dur="9s" repeatCount="indefinite" values="M300 30c40 10 70 40 80 80s-20 70 0 100-30 60-70 50-60-40-90-30-50-40-20-80 60-130 100-120z;M310 40c45 15 60 30 70 75s-10 80 5 105-40 55-75 40-55-35-85-30-60-45-25-85 65-120 110-105z;M300 30c40 10 70 40 80 80s-20 70 0 100-30 60-70 50-60-40-90-30-50-40-20-80 60-130 100-120z"/></path>
           <path fill="#2E7D74" opacity=".85" d="M60 80c30-20 70 0 70 30s-30 40-50 30-50-40-20-60z"><animate attributeName="d" dur="7s" repeatCount="indefinite" values="M60 80c30-20 70 0 70 30s-30 40-50 30-50-40-20-60z;M55 85c35-25 80 5 70 35s-40 35-55 25-45-40-15-60z;M60 80c30-20 70 0 70 30s-30 40-50 30-50-40-20-60z"/></path>
-          <rect x="70" y="150" width="280" height="320" rx="140" fill="#0E3B43" data-parallax="0.05"/>
-          <g transform="translate(150 200)">
-            <path d="M40 90h80l14 180H26z" fill="#F6F4EF"/><rect x="50" y="40" width="60" height="54" rx="10" fill="#F7A600"/>
-            <path d="M110 50h52l10 18h-62z" fill="#F7A600"/><rect x="45" y="140" width="70" height="80" rx="8" fill="#fff"/>
-            <path d="M58 165h44M58 182h30" stroke="#0E3B43" stroke-width="6" stroke-linecap="round"/>
-            <g fill="#BFE7E1"><circle cx="190" cy="56" r="6"><animate attributeName="cx" values="180;215" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.6s" repeatCount="indefinite"/></circle><circle cx="186" cy="70" r="4"><animate attributeName="cx" values="178;210" dur="1.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;0" dur="1.3s" repeatCount="indefinite"/></circle></g>
+          <!-- Hero photo clipped to the arch (Unsplash, see src/js/images.js) -->
+          <defs><clipPath id="hero-arch"><rect x="70" y="150" width="280" height="320" rx="140"/></clipPath></defs>
+          <g data-parallax="0.05">
+            <rect x="70" y="150" width="280" height="320" rx="140" fill="#0E3B43"/>
+            <image href="https://images.unsplash.com/photo-1669101602108-fa5ba89507ee?auto=format&amp;fit=crop&amp;w=600&amp;h=690&amp;q=75" x="70" y="150" width="280" height="320" preserveAspectRatio="xMidYMid slice" clip-path="url(#hero-arch)"/>
           </g>
           <path d="M40 400l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#F7A600"><animateTransform attributeName="transform" type="rotate" from="0 40 428" to="360 40 428" dur="8s" repeatCount="indefinite"/></path>
         </svg>
@@ -64,7 +63,7 @@
 <section class="section pt-0"><div class="container"><div class="row g-5 align-items-center">
   <div class="col-lg-6 position-relative">
     <div class="rounded-5 overflow-hidden" style="aspect-ratio:1;background:linear-gradient(135deg,#2E7D74,#0E3B43)" data-reveal>
-      <svg viewBox="0 0 400 400" class="w-100 h-100" aria-hidden="true"><g data-parallax="0.12"><circle cx="300" cy="90" r="60" fill="#F7A600" opacity=".9"/><rect x="60" y="120" width="180" height="220" rx="24" fill="#fff" opacity=".12"/><path d="M90 200h120M90 240h90M90 280h110" stroke="#fff" stroke-width="10" stroke-linecap="round" opacity=".5"/></g></svg>
+      <img class="photo" src="https://images.unsplash.com/photo-1744681984533-ce43dce4cc70?auto=format&fit=crop&q=75&w=800&h=800" srcset="https://images.unsplash.com/photo-1744681984533-ce43dce4cc70?auto=format&fit=crop&q=75&w=400&h=400 400w, https://images.unsplash.com/photo-1744681984533-ce43dce4cc70?auto=format&fit=crop&q=75&w=800&h=800 800w, https://images.unsplash.com/photo-1744681984533-ce43dce4cc70?auto=format&fit=crop&q=75&w=1200&h=1200 1200w" sizes="(max-width: 992px) 100vw, 50vw" alt="Operator using a floor scrubber inside a building" loading="lazy" decoding="async">
     </div>
     <div class="position-absolute bg-white rounded-4 p-4 shadow" style="right:-10px;bottom:30px" data-reveal><b class="d-block display-5" style="color:var(--teal)" data-count="13">13</b>Years of experience</div>
   </div>
@@ -127,7 +126,7 @@
       <div id="tab-1" role="tabpanel" hidden><span class="eyebrow" style="background:var(--sun);color:var(--teal)">Our specialty</span><h2 class="mt-3">Healthcare-grade hygiene</h2><p class="op">Clinics, labs and gyms trust our electrostatic disinfection and validated protocols.</p><p><b>✓ RKI-listed disinfectants</b><br><span class="op">Effective against bacteria and enveloped viruses.</span></p></div>
     </div>
   </div>
-  <div class="col-lg-6"><div class="video-thumb"><button class="play" type="button" data-bs-toggle="collapse" data-bs-target="#video-note" aria-expanded="false" aria-controls="video-note" aria-label="Play company film">▶</button><div id="video-note" class="collapse position-absolute bottom-0 start-0 end-0 m-3 p-3 bg-white rounded-4 small" style="color:var(--teal)">Our 90-second company film is coming soon. Meanwhile, book a free site survey to see us in action.</div></div></div>
+  <div class="col-lg-6"><div class="video-thumb"><img class="photo vt-img" src="https://images.unsplash.com/photo-1482449609509-eae2a7ea42b7?auto=format&fit=crop&q=75&w=900&h=700" srcset="https://images.unsplash.com/photo-1482449609509-eae2a7ea42b7?auto=format&fit=crop&q=75&w=600&h=467 600w, https://images.unsplash.com/photo-1482449609509-eae2a7ea42b7?auto=format&fit=crop&q=75&w=900&h=700 900w, https://images.unsplash.com/photo-1482449609509-eae2a7ea42b7?auto=format&fit=crop&q=75&w=1400&h=1089 1400w" sizes="(max-width: 992px) 100vw, 50vw" alt="Technician on a scissor lift cleaning a building facade" loading="lazy" decoding="async"><button class="play" type="button" data-bs-toggle="collapse" data-bs-target="#video-note" aria-expanded="false" aria-controls="video-note" aria-label="Play company film">▶</button><div id="video-note" class="collapse position-absolute bottom-0 start-0 end-0 m-3 p-3 bg-white rounded-4 small" style="color:var(--teal)">Our 90-second company film is coming soon. Meanwhile, book a free site survey to see us in action.</div></div></div>
 </div></div></section>
 
 <!-- CTA STRIP -->
